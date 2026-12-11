@@ -1,0 +1,33 @@
+.navbar{
+    background: #172554;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.navbar h2{
+    margin: 0;
+    font-size: 25px;
+
+}
+.navbar h2 span{
+    color: #f59e0b;
+
+}
+.liens{
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+
+}
+.liens a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+.liens a:hover {
+  color: #fbbf24;
+}
